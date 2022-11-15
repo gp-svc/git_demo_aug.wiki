@@ -4,7 +4,7 @@
 
 
 ### test case as h3 header
-````
+```
 ```java
 class Simple{  
     public static void main(String args[]){  
@@ -12,6 +12,6 @@ class Simple{
     }  
 }
 ```
-````
+```
 
 ***
